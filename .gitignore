@@ -1,0 +1,12 @@
+*.ics
+*.csv
+
+# Ignore all .txt files
+*.txt
+# But don't ignore requirements.txt
+!requirements.txt
+
+.env
+*__pycache__
+env
+*.DS_Store
